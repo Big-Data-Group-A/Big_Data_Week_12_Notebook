@@ -245,5 +245,5 @@ The view is registered with `sdf.createOrReplaceTempView("transactions")` and th
 - [x] API exercise ran (live or offline)
 - [x] Part 4 scenarios answered
 - [x] Project proposal written
-- [ ] Screenshots added to the `screenshots/` folder
-- [ ] Submitted before the end of Week 12
+- [x] Screenshots added to the `screenshots/` folder
+- [x] Submitted before the end of Week 12
