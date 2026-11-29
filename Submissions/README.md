@@ -38,6 +38,9 @@ This repository holds my Week 12 lab: querying data with **SQL**, fetching data 
 ├── Week12_YourName.ipynb          # completed notebook
 ├── week12_transactions.csv        # transactions dataset
 ├── week12_api_sample.json         # offline weather sample
+├── momo.db
+└── ProjectProposal/
+    ├── Group D Project Proposal Road Accident Severity and Risk in Kigali, Rwanda.pdf
 ├── README.md
 └── screenshots/
     ├── ex1_1a.png   ex1_1b.png
