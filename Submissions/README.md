@@ -1,11 +1,16 @@
 # Week 12 Lab: Big Data Tools (SQL, APIs, PySpark)
 
 **Course:** Introduction to Big Data Analytics, AUCA
+
 **Instructor:** Prince Ishimwe
-**Student:** YOUR NAME
-**Student ID:** YOUR ID
-**Program:** YOUR PROGRAM
-**Group:** Group D, Road Accident Risk Analysis in Rwanda
+
+**Student:** IREMBERE OLIVIER
+
+**Student ID:** 28392
+
+**Program:** SENG
+
+**Group:** Group D, 
 
 This repository holds my Week 12 lab: querying data with **SQL**, fetching data from an **API** and reading **JSON**, and scaling analysis with **PySpark**. The lab uses 2,000 mobile-money transactions (November 2026, about 119.9M RWF) and a 24-hour Kigali weather forecast.
 
@@ -82,11 +87,11 @@ The CSV is loaded into an SQLite database (`momo.db`, table `transactions`) and 
 
 **Screenshot 1.1(a)**
 
-![Exercise 1.1a](screenshots/ex1_1a.png)
+![Exercise 1.1a](screenshots/Exercise1.1(a).png)
 
 **Screenshot 1.1(b)**
 
-![Exercise 1.1b](screenshots/ex1_1b.png)
+![Exercise 1.1b](screenshots/Exercise1.1(b).png)
 
 ### Exercise 1.2: GROUP BY
 
@@ -95,11 +100,11 @@ The CSV is loaded into an SQLite database (`momo.db`, table `transactions`) and 
 
 **Screenshot 1.2(a)**
 
-![Exercise 1.2a](screenshots/ex1_2a.png)
+![Exercise 1.2a](screenshots/Exercise1.2(a).png)
 
 **Screenshot 1.2(b)**
 
-![Exercise 1.2b](screenshots/ex1_2b.png)
+![Exercise 1.2b](screenshots/Exercise1.2(b).png)
 
 ### Exercise 1.3: The busiest hour
 
@@ -108,11 +113,11 @@ The CSV is loaded into an SQLite database (`momo.db`, table `transactions`) and 
 
 **Screenshot 1.3(a)**
 
-![Exercise 1.3a](screenshots/ex1_3a.png)
+![Exercise 1.3a](screenshots/Exercise1.3(a).png)
 
 **Screenshot 1.3(b)**
 
-![Exercise 1.3b](screenshots/ex1_3b.png)
+![Exercise 1.3b](screenshots/Exercise1.3(b).png)
 
 ---
 
@@ -124,7 +129,7 @@ Parse a JSON string with `json.loads` and print the city, the number of readings
 
 **Screenshot 2.1**
 
-![Exercise 2.1](screenshots/ex2_1.png)
+![Exercise 2.1](screenshots/Exercise2.1.png)
 
 ### Exercise 2.2: Call a real API
 
@@ -141,7 +146,7 @@ Live results may differ from the sample file.
 
 **Screenshot 2.2**
 
-![Exercise 2.2](screenshots/ex2_2.png)
+![Exercise 2.2](screenshots/Exercise2.2.png)
 
 ### Exercise 2.3: API data meets your toolbox
 
@@ -149,7 +154,7 @@ Build a DataFrame with `time` and `temp_c`, run `describe()`, and count hours at
 
 **Screenshot 2.3**
 
-![Exercise 2.3](screenshots/ex2_3.png)
+![Exercise 2.3](screenshots/Exercise2.3.png)
 
 ---
 
@@ -161,7 +166,7 @@ Load the CSV into a Spark DataFrame `sdf` with `header=True, inferSchema=True`. 
 
 **Screenshot 3.1**
 
-![Exercise 3.1](screenshots/ex3_1.png)
+![Exercise 3.1](screenshots/Exercise3.1.png)
 
 ### Exercise 3.2: Filter
 
@@ -170,11 +175,11 @@ Load the CSV into a Spark DataFrame `sdf` with `header=True, inferSchema=True`. 
 
 **Screenshot 3.2(a)**
 
-![Exercise 3.2a](screenshots/ex3_2a.png)
+![Exercise 3.2a](screenshots/Exercise3.2(a).png)
 
 **Screenshot 3.2(b)**
 
-![Exercise 3.2b](screenshots/ex3_2b.png)
+![Exercise 3.2b](screenshots/Exercise3.2(b).png)
 
 ### Exercise 3.3: groupBy
 
@@ -184,15 +189,15 @@ Load the CSV into a Spark DataFrame `sdf` with `header=True, inferSchema=True`. 
 
 **Screenshot 3.3(a)**
 
-![Exercise 3.3a](screenshots/ex3_3a.png)
+![Exercise 3.3a](screenshots/Exercise3.3(a).png)
 
 **Screenshot 3.3(b)**
 
-![Exercise 3.3b](screenshots/ex3_3b.png)
+![Exercise 3.3b](screenshots/Exercise3.3(b).png)
 
 **Screenshot 3.3(c)**
 
-![Exercise 3.3c](screenshots/ex3_3c.png)
+![Exercise 3.3c](screenshots/Exercise3.3(c).png)
 
 ---
 
@@ -204,7 +209,7 @@ The view is registered with `sdf.createOrReplaceTempView("transactions")` and th
 
 **Screenshot Bonus**
 
-![Bonus](screenshots/bonus.png)
+![Bonus](screenshots/Bonus(+3)—SparkspeaksSQLtoo.png)
 
 ---
 
