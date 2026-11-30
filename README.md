@@ -1,6 +1,7 @@
 # Week 12 Lab: What We Did
 
-**Name:** ______  **Student ID:** ______  **Program:** ______
+**Name:** Akimana Doris  **Student ID:** 26675 
+
 **Course:** AUCA · Introduction to Big Data Analytics
 
 This README records how the Week 12 lab was completed: what each step was, what it showed, and what went wrong along the way.
@@ -101,12 +102,3 @@ Drafted a template. Key point: with only 11 flagged of 2,000, a model that alway
 3. Choose **Restart and Run All** and confirm there are no errors and the checkpoints match.
 4. On Google Colab, uncomment `!pip install pyspark` in the setup cell (Java is already there).
 
-## 8. Submission checklist
-
-- [ ] Notebook renamed `Week12_YourName`
-- [ ] Name, ID and program filled in
-- [ ] Restart and Run All completes with no errors
-- [ ] Part 4 written in your own words
-- [ ] Part 5 proposal written for your group
-- [ ] Screenshots included
-- [ ] Submitted before the end of Week 12
